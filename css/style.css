@@ -1217,7 +1217,9 @@ h1, h2, h3, h4, .font-serif {
    KHU VỰC 3: THIỀN VIỆN TRỰC TUYẾN VÀ NHẠC THIỀN LIDO
    ========================================================================== */
 .zen-meditation-ambient {
-  background: radial-gradient(circle at 50% 30%, rgba(27, 77, 62, 0.3) 0%, rgba(4, 9, 6, 0.98) 70%);
+  background: 
+    radial-gradient(circle at 50% 30%, rgba(27, 77, 62, 0.4) 0%, rgba(4, 9, 6, 0.92) 75%),
+    url('../assets/zen_thien_duong_grand_hall.jpg') center top / cover no-repeat;
   position: relative;
   overflow: hidden;
 }

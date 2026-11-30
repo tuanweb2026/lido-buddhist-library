@@ -38,6 +38,10 @@
       btn_visit_temple: 'Viếng Chùa Online',
       btn_explore_3d: 'Khám phá Không Gian 3D',
       btn_support_tea: 'Gửi Một Tách Trà',
+      btn_enter_meditation_hall: 'Vào Thiền Đường — Đi Chùa Online',
+      altar_tag: 'Thiền Đường Tâm Linh Trực Tuyến',
+      altar_title: 'Không Gian Vào Thiền Đường — Đi Chùa Online',
+      altar_desc: 'Nơi quý Phật tử dù ở bất cứ nơi đâu cũng có thể hướng tâm về Tam Bảo: Thắp nén tâm hương, thỉnh chuông gõ mõ, lạy Phật, dâng sớ cầu an và rút quẻ lời Phật dạy.',
 
       // Bell & Mindfulness
       bell_title: 'Chuông Tỉnh Thức',
@@ -161,6 +165,10 @@
       btn_visit_temple: 'Visit Online Temple',
       btn_explore_3d: 'Explore 3D Sanctuary',
       btn_support_tea: 'Offer a Cup of Tea',
+      btn_enter_meditation_hall: 'Enter Meditation Hall (Online Sanctuary)',
+      altar_tag: 'Online Sacred Meditation Hall',
+      altar_title: 'Enter Meditation Hall & Online Sanctuary',
+      altar_desc: 'A serene sanctuary where practitioners can turn towards the Triple Gem: offer mindful incense, strike the wooden fish and bell, bow to the Buddha, and receive daily wisdom.',
 
       // Bell & Mindfulness
       bell_title: 'Mindfulness Bell',
