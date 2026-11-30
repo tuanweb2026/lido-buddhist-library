@@ -227,7 +227,8 @@
   });
 
   // Boot
-  setScene(localStorage.getItem("lido_lib_scene") || "assets/sanctuary-forest.jpg");
+  const curScene = localStorage.getItem("lido_lib_scene");
+  setScene(curScene && curScene !== "assets/sanctuary-forest.jpg" ? curScene : "assets/zen_thien_duong_grand_hall.jpg");
   document.getElementById("tdMethodBox").textContent = METHODS.anapana;
   updateUI();
   renderJournal();
