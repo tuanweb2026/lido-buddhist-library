@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Khu Di Tích Trưởng Lão Thích Thông Lạc — Thủy Mặc 3D</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #f2eee5; overflow: hidden; font: 13px/1.35 'Noto Serif', ui-serif, Georgia, serif; }
+  #c { display: block; width: 100vw; height: 100dvh; cursor: crosshair; touch-action: none; }
+  #hud { position: fixed; top: 8px; left: 8px; padding: 6px 8px; background: rgba(24, 22, 20, 0.72); color: #f2eee5; white-space: pre; pointer-events: none; border-radius: 3px; font: 11px/1.4 ui-monospace, monospace; z-index: 5; }
+  #hint { position: fixed; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); transform: translateX(-50%); color: #2a2622; background: rgba(242, 238, 229, 0.72); padding: 4px 12px; border-radius: 999px; transition: opacity 1.2s; pointer-events: none; opacity: 0; letter-spacing: 0.03em; z-index: 4; white-space: nowrap; }
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #2a2622; background: #f2eee5; font-size: 16px; letter-spacing: 0.08em; z-index: 10; }
+  .paperbg { position: fixed; pointer-events: none; z-index: 1; border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(242, 238, 229, 0.94), rgba(242, 238, 229, 0.78) 60%, rgba(242, 238, 229, 0)); }
+  #poembg { right: max(4px, 1.2vw); top: max(36px, 7vh); width: clamp(140px, 14vw, 220px); height: clamp(320px, 46vh, 520px); }
+  #poem { position: fixed; right: max(24px, 3.4vw); top: max(56px, 9vh); writing-mode: vertical-rl; font-family: 'Noto Serif', Georgia, serif;
+    font-size: clamp(15px, 1.5vw, 22px); line-height: 1.65; letter-spacing: 0.08em; color: rgba(28, 24, 20, 0.84); mix-blend-mode: multiply;
+    text-shadow: 0 0 1px rgba(28, 24, 20, 0.25); pointer-events: none; user-select: none; z-index: 2; }
+  #poem .line, #poem .sig { display: block; }
+  #poem .sig { font-size: 0.68em; padding-top: 2.8em; color: rgba(28, 24, 20, 0.76); font-family: 'Noto Serif', Georgia, serif; letter-spacing: 0.06em; }
+  #sealbg { right: max(0px, 1.2vw); bottom: max(6px, 1.2vh); width: clamp(104px, 11vw, 165px); aspect-ratio: 1;
+    background: radial-gradient(closest-side, rgba(242, 238, 229, 0.95), rgba(242, 238, 229, 0.9) 48%, rgba(242, 238, 229, 0.55) 74%, rgba(242, 238, 229, 0)); }
+  #seal { position: fixed; right: max(26px, 3.8vw); bottom: max(28px, 5vh); width: clamp(44px, 5.2vw, 72px); mix-blend-mode: multiply; opacity: 0.9; pointer-events: none; z-index: 2; }
+  #caption { position: fixed; left: max(22px, 3vw); bottom: max(22px, 4vh); max-width: min(460px, 78vw); pointer-events: none; z-index: 3;
+    color: rgba(28, 24, 20, 0.85); transition: opacity 0.9s ease; opacity: 0; }
+  #caption .cap-title { font-size: clamp(14px, 1.4vw, 20px); font-weight: 700; letter-spacing: 0.05em; margin-bottom: 3px; }
+  #caption .cap-sub { font-size: clamp(11px, 1.0vw, 14px); color: rgba(42, 38, 34, 0.76); font-style: italic; }
+  #topbar { position: fixed; top: max(14px, 2vh); left: max(16px, 2vw); display: flex; gap: 8px; z-index: 6; flex-wrap: wrap; }
+  .ink-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border-radius: 999px; border: 1px solid rgba(42, 38, 34, 0.25);
+    background: rgba(242, 238, 229, 0.86); color: #24201c; font: 12.5px/1.2 'Noto Serif', Georgia, serif; text-decoration: none; cursor: pointer;
+    backdrop-filter: blur(4px); transition: background 0.2s, border-color 0.2s; }
+  .ink-btn:hover { background: rgba(242, 238, 229, 0.98); border-color: rgba(42, 38, 34, 0.55); }
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ma-shan-zheng@5.3.1/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif@5.2.5/vietnamese.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="topbar">
+  <a class="ink-btn" href="../kinh-sach.html">← Quay lại Tủ Sách</a>
+  <a class="ink-btn" id="modeBtn" href="./">🚶 Tự do khám phá</a>
+  <button class="ink-btn" id="soundBtn" type="button">🔊 Âm thanh</button>
+</div>
+<div id="hud" hidden></div>
+<div id="hint">Click để nhìn quanh · WASD di chuyển · Q/E xoay · Shift đi nhanh · B gió nhẹ/tĩnh · M âm thanh · R raw · H HUD</div>
+<div id="caption"><div class="cap-title"></div><div class="cap-sub"></div></div>
+<div id="poembg" class="paperbg"></div>
+<div id="poem" lang="vi" aria-label="Tâm bất động thanh thản an lạc vô sự — Tu viện Chơn Như">
+  <span class="line">Tâm Bất Động</span><span class="line">Thanh Thản An Lạc</span><span class="sig">Tu Viện Chơn Như</span>
+</div>
+<div id="sealbg" class="paperbg"></div>
+<svg id="seal" viewBox="0 0 100 100" aria-hidden="true">
+  <defs>
+    <filter id="stamp" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.22" numOctaves="3" seed="9" result="m"/>
+      <feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 2.15" result="holes"/>
+      <feComposite in="d" in2="holes" operator="in"/>
+    </filter>
+    <mask id="cut">
+      <rect width="100" height="100" fill="#fff"/>
+      <g font-family="'Noto Serif', Georgia, serif" font-weight="700" font-size="25" fill="#000" text-anchor="middle">
+        <text x="50" y="44">CHƠN</text>
+        <text x="50" y="76">NHƯ</text>
+      </g>
+    </mask>
+  </defs>
+  <g filter="url(#stamp)"><rect x="3" y="3" width="94" height="94" rx="6" fill="#b3362b" mask="url(#cut)"/></g>
+</svg>
+<div id="loading">Đang mài mực trên giấy tuyên…</div>
+<script>
+  (function() {
+    const q = new URLSearchParams(location.search);
+    if (q.get('manual') === '1') { document.getElementById('topbar').style.display = 'none'; return; }
+    const modeBtn = document.getElementById('modeBtn');
+    if (q.get('reel') === 'tour') {
+      modeBtn.href = './';
+      modeBtn.textContent = '🚶 Tự do khám phá';
+    } else {
+      modeBtn.href = './?reel=tour';
+      modeBtn.textContent = '🎥 Xem Tour 3D';
+    }
+    document.getElementById('soundBtn').addEventListener('click', () => {
+      window.dispatchEvent(new KeyboardEvent('keydown', { code: 'KeyM' }));
+    });
+  })();
+</script>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
