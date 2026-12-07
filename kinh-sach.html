@@ -507,12 +507,70 @@
     .footer-links a:hover { color: var(--color-accent); }
     .footer-copy { font-size: 12px; color: var(--color-muted); }
 
+    /* ================= VIDEO 3D CHƠN NHƯ ================= */
+    .cn-video-section {
+      max-width: 1240px;
+      margin: 24px auto 8px;
+      padding: 0 24px;
+    }
+    .cn-video-card {
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(40, 78, 66, 0.22);
+      background: #101914;
+      box-shadow: 0 18px 44px rgba(24, 33, 27, 0.14);
+    }
+    .cn-video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0a100d;
+    }
+    .cn-video-player {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #0a100d;
+    }
+    .cn-video-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 22px;
+      background: linear-gradient(135deg, rgba(16, 25, 20, 0.98), rgba(24, 42, 34, 0.96));
+      color: #dce5df;
+      font-size: 13px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .cn-video-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .cn-video-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #f2f4ef;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
     /* RESPONSIVE */
     @media (max-width: 860px) {
       .hero-card { grid-template-columns: 1fr; padding: 26px 20px; gap: 20px; }
       .hero-image-wrap { height: 180px; }
       .desktop-nav { display: none; }
       .sutta-grid { grid-template-columns: 1fr; }
+      .cn-video-meta { padding: 12px 16px; }
     }
   </style>
 </head>
@@ -532,10 +590,10 @@
       <nav class="desktop-nav" aria-label="Điều hướng">
         <a href="index.html" data-i18n="nav_home">Trang chủ</a>
         <a href="kinh-sach.html" class="active" data-i18n="nav_suttas">📖 Tủ Sách Nikāya</a>
+        <a href="tu-vien-chon-nhu-3d/?reel=tour" data-i18n="nav_chon_nhu_3d">🪷 Tu Viện Chơn Như 3D</a>
         <a href="#thien-duong">🪷 Thiền Đường</a>
         <a href="chua-online.html" data-i18n="nav_temple">🛕 Chùa Online (Liên Hoa Các)</a>
         <a href="than-so-hoc.html" data-i18n="nav_numerology">🔮 Thần Số Học</a>
-        <a href="tu-vien-chon-nhu-3d/?reel=tour" data-i18n="nav_chon_nhu_3d">🪷 Tu Viện Chơn Như 3D</a>
       </nav>
 
       <div class="header-actions" style="display:flex;align-items:center;gap:10px;">
@@ -560,6 +618,38 @@
       </div>
     </div>
   </header>
+
+  <!-- ================= VIDEO 3D TU VIỆN CHƠN NHƯ ================= -->
+  <section id="video-chon-nhu-3d" class="cn-video-section" aria-label="Video 3D Tu Viện Chơn Như">
+    <div class="td-head">
+      <div>
+        <h2>🎬 Video 3D Thủy Mặc — Khu Di Tích Tu Viện Chơn Như</h2>
+        <p>Hành trình chiêm bái 3D khu di tích Lăng Mộ Trưởng Lão Thích Thông Lạc theo phong cách tranh thủy mặc, nhịp quay chậm rãi qua từng tấm bia đá lời dạy kèm nhạc nền thiền tịnh.</p>
+      </div>
+      <div class="td-head-actions">
+        <a href="tu-vien-chon-nhu-3d/?reel=tour" class="td-btn td-btn-primary" style="text-decoration:none">🪷 Khám Phá 3D Tương Tác</a>
+        <a href="assets/chon-nhu-ink-wash-3d.mp4" download="chon-nhu-ink-wash-3d.mp4" class="td-btn" style="text-decoration:none">⬇️ Tải Video MP4</a>
+      </div>
+    </div>
+
+    <div class="cn-video-card">
+      <div class="cn-video-frame">
+        <video class="cn-video-player" controls playsinline preload="metadata" poster="assets/chon-nhu-ink-wash-poster.jpg">
+          <source src="assets/chon-nhu-ink-wash-3d.mp4" type="video/mp4">
+          Trình duyệt của bạn không hỗ trợ phát video HTML5.
+        </video>
+      </div>
+      <div class="cn-video-meta">
+        <div class="cn-video-badges">
+          <span class="cn-video-badge">🎞️ 1280×720 HD</span>
+          <span class="cn-video-badge">⏱️ 01:12</span>
+          <span class="cn-video-badge">🎵 Nhạc nền thiền tịnh</span>
+          <span class="cn-video-badge">🪨 8 tấm bia đá lời dạy Trưởng Lão</span>
+        </div>
+        <span style="color:#a7bdb2;font-size:12.5px">Bấm nút phát để xem toàn màn hình hoặc mở bản 3D tương tác</span>
+      </div>
+    </div>
+  </section>
 
   <!-- ================= HERO BANNER ================= -->
   <section class="library-hero">
@@ -638,11 +728,11 @@
     </div>
   </main>
 
-  <!-- ================= THIỀN ĐƯỜNG NGUYÊN THỦY ================= -->
+  <!-- ================= THIỀN ĐƯỜNG THỰC HÀNH ================= -->
   <section id="thien-duong" class="td-section">
     <div class="td-head">
       <div>
-        <h2>🪷 Thiền Đường Thực Hành Nguyên Thủy</h2>
+        <h2>🪷 Thiền Đường Thực Hành</h2>
         <p>Sau khi đọc Kinh Nikāya &amp; sách Trưởng Lão Thích Thông Lạc, mời bạn bước vào không gian tĩnh tọa với đồng hồ chuông đồng, 4 lớp âm thanh 432Hz và nhật ký công phu.</p>
       </div>
       <div class="td-head-actions">
