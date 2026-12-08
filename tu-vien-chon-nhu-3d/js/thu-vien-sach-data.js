@@ -10,7 +10,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2019/05/sach-dao-duc-giai-thoat-215x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/sach-dao-duc-giai-thoat/",
-    "videoUrl": "./media-sach/sach_01_dao_duc_giai_thoat/renders/sach_01_dao_duc_giai_thoat_v01.mp4",
+    "videoUrl": "./assets/videos/sach_01.mp4",
     "duration": "2:05",
     "summary": "Cuốn sách là bài pháp âm Trưởng Lão Thích Thông Lạc ghi lại sau khi hai vị đệ tử (thầy Mật Hạnh và thầy Từ Minh) nhập thất tu đúng pháp trong 1 năm 6 tháng và chứng đạt sơ khởi An Chỉ Định (tâm thanh tịnh, hỷ lạc khinh an, ly tham-sân-si). Trưởng Lão khẳng…",
     "highlights": [
@@ -29,7 +29,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2019/05/sach-nhac-nho-tu-sinh-197x300.jpeg",
     "sourceUrl": "https://tuvienchonnhu.net/huong-dan-nhac-nho-tu-sinh/",
-    "videoUrl": "./media-sach/sach_02_huong_dan_nhac_nho_tu_sinh/renders/sach_02_huong_dan_nhac_nho_tu_sinh_v01.mp4",
+    "videoUrl": "./assets/videos/sach_02.mp4",
     "duration": "0:28",
     "summary": "Nội dung cốt lõi: Những lời nhắc nhở thiết thực dành cho tu sinh về nếp sống độc cư, giữ gìn giới luật, phòng hộ sáu căn, chuyên tâm tu tập Tứ Chánh Cần và Như Lý Tác Ý mỗi ngày để sớm thành tựu tâm thanh tịnh.",
     "highlights": [
@@ -45,7 +45,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Thiền Định & Pháp Tu",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-37-Pham-tro-dao-26-6-2013-205x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/ba-muoi-bay-pham-tro-dao/",
-    "videoUrl": "./media-sach/sach_03_ba_muoi_bay_pham_tro_dao/renders/sach_03_ba_muoi_bay_pham_tro_dao_v01.mp4",
+    "videoUrl": "./assets/videos/sach_03.mp4",
     "duration": "1:39",
     "summary": "Trưởng Lão trình bày lộ trình tu tập rõ ràng gồm 8 nhóm:",
     "highlights": [
@@ -64,7 +64,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Dao-duc-lam-Nguoi-tap1-01-3-2013-205x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/dao-duc-lam-nguoi-2-tap/",
-    "videoUrl": "./media-sach/sach_04_dao_duc_lam_nguoi/renders/sach_04_dao_duc_lam_nguoi_v01.mp4",
+    "videoUrl": "./assets/videos/sach_04.mp4",
     "duration": "1:33",
     "summary": "Dung lượng nguyên bản: ~108.144 từ (2 tập)",
     "highlights": [
@@ -83,7 +83,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Phật Gốc & Chánh Kiến",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-DVXP-Bia-01-215x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/duong-ve-xu-phat-10-tap/",
-    "videoUrl": "./media-sach/sach_05_duong_ve_xu_phat/renders/sach_05_duong_ve_xu_phat_v01.mp4",
+    "videoUrl": "./assets/videos/sach_05.mp4",
     "duration": "1:21",
     "summary": "Dung lượng nguyên bản: ~219.941 từ (bộ 10 tập)",
     "highlights": [
@@ -102,7 +102,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Giao-an-Duc-Hieu-Sinh-tap1-16-5-2012-215x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/giao-an-duc-hieu-sinh-3-tap/",
-    "videoUrl": "./media-sach/sach_06_giao_an_duc_hieu_sinh/renders/sach_06_giao_an_duc_hieu_sinh_v01.mp4",
+    "videoUrl": "./assets/videos/sach_06.mp4",
     "duration": "1:00",
     "summary": "1. Không gieo thương tổn bằng thân và lời: Như câu chuyện Những cây đinh, mỗi lời nói giận dữ hay hành động thô bạo đều để lại vết sẹo khó lành trong lòng người.",
     "highlights": [
@@ -120,7 +120,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Giao-an-Dao-duc-Ly-tham-tap1-16-4-2013-215x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/giao-an-dao-duc-ly-tham-tap-1/",
-    "videoUrl": "./media-sach/sach_07_giao_an_dao_duc_ly_tham/renders/sach_07_giao_an_dao_duc_ly_tham_v01.mp4",
+    "videoUrl": "./assets/videos/sach_07.mp4",
     "duration": "0:50",
     "summary": "1. Không lấy của không cho: Tôn trọng tuyệt đối tài sản, mồ hôi công sức của người khác.",
     "highlights": [
@@ -138,7 +138,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Giao-an-Dao-Duc-Gia-Dinh-tap1-13-12-2012-215x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/giao-an-dao-duc-gia-dinh-tap-1/",
-    "videoUrl": "./media-sach/sach_08_giao_an_dao_duc_gia_dinh/renders/sach_08_giao_an_dao_duc_gia_dinh_v01.mp4",
+    "videoUrl": "./assets/videos/sach_08.mp4",
     "duration": "0:50",
     "summary": "1. Giữ trọn đức chung thủy: Không tà dâm, bảo vệ danh dự và hạnh phúc của chính gia đình mình và gia đình người khác.",
     "highlights": [
@@ -156,7 +156,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Gioi-duc-lam-nguoi-Bia-01-213x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/gioi-duc-lam-nguoi-2-tap/",
-    "videoUrl": "./media-sach/sach_09_gioi_duc_lam_nguoi/renders/sach_09_gioi_duc_lam_nguoi_v01.mp4",
+    "videoUrl": "./assets/videos/sach_09.mp4",
     "duration": "0:52",
     "summary": "Bộ sách 2 tập giảng giải chi tiết từng giới luật oai nghi (Chúng Học Pháp) để rèn luyện phong thái điềm đạm, trang nghiêm và tỉnh thức:",
     "highlights": [
@@ -173,7 +173,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Hoi-dap-oai-nghi-chanh-hanh-08-12-2011-205x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/hoi-dap-oai-nghi-chanh-hanh/",
-    "videoUrl": "./media-sach/sach_10_hoi_dap_oai_nghi_chanh_hanh/renders/sach_10_hoi_dap_oai_nghi_chanh_hanh_v01.mp4",
+    "videoUrl": "./assets/videos/sach_10.mp4",
     "duration": "0:51",
     "summary": "Cuốn sách tập hợp các bức thư trả lời trực tiếp của Trưởng Lão cho quý tu sĩ và cư sĩ về:",
     "highlights": [
@@ -189,7 +189,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Lich-su-chua-Am-01-12-2013-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/lich-su-chua-am/",
-    "videoUrl": "./media-sach/sach_11_lich_su_chua_am/renders/sach_11_lich_su_chua_am_v01.mp4",
+    "videoUrl": "./assets/videos/sach_11.mp4",
     "duration": "0:40",
     "summary": "Ngày đọc & tóm tắt: 2026-12-08",
     "highlights": [
@@ -208,7 +208,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Phật Gốc & Chánh Kiến",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Linh-hon-khong-co-bia1-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/linh-hon-khong-co/",
-    "videoUrl": "./media-sach/sach_12_linh_hon_khong_co/renders/sach_12_linh_hon_khong_co_v01.mp4",
+    "videoUrl": "./assets/videos/sach_12.mp4",
     "duration": "0:44",
     "summary": "Ngày đọc & tóm tắt: 2026-12-08",
     "highlights": [
@@ -227,7 +227,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Long-Yeu-Thuong-tap1-02-01-2013-205x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/long-yeu-thuong-2-tap/",
-    "videoUrl": "./media-sach/sach_13_long_yeu_thuong/renders/sach_13_long_yeu_thuong_v01.mp4",
+    "videoUrl": "./assets/videos/sach_13.mp4",
     "duration": "0:39",
     "summary": "Ngày đọc & tóm tắt: 2026-12-08",
     "highlights": [
@@ -246,7 +246,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Thiền Định & Pháp Tu",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Muon-chung-dao-27-3-2014-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/muon-chung-dao-phai-tu-phap-mon-nao/",
-    "videoUrl": "./media-sach/sach_14_muon_chung_dao_phai_tu_phap_mon_nao/renders/sach_14_muon_chung_dao_phai_tu_phap_mon_nao_v01.mp4",
+    "videoUrl": "./assets/videos/sach_14.mp4",
     "duration": "0:42",
     "summary": "1. Giới luật: Nền tảng ly dục, ly ác pháp, sống độc cư.",
     "highlights": [
@@ -264,7 +264,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Thiền Định & Pháp Tu",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-12-Cua-vao-dao-Bia-1-25-2-2012-207x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/muoi-hai-cua-vao-dao/",
-    "videoUrl": "./media-sach/sach_15_muoi_hai_cua_vao_dao/renders/sach_15_muoi_hai_cua_vao_dao_v01.mp4",
+    "videoUrl": "./assets/videos/sach_15.mp4",
     "duration": "0:36",
     "summary": "Ngày đọc & tóm tắt: 2026-12-08",
     "highlights": [
@@ -283,7 +283,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Nguoi-PT-can-biet-tap1-28-9-2012-205x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/nguoi-phat-tu-can-biet-2-tap/",
-    "videoUrl": "./media-sach/sach_16_nguoi_phat_tu_can_biet/renders/sach_16_nguoi_phat_tu_can_biet_v01.mp4",
+    "videoUrl": "./assets/videos/sach_16.mp4",
     "duration": "0:43",
     "summary": "1. Hiểu đúng về Tam Bảo (Phật – Pháp – Tăng) và ý nghĩa thật sự của việc quy y, thọ Ngũ Giới.",
     "highlights": [
@@ -300,7 +300,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Nhung-buc-tam-thu-tap1-23-9-2013-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/nhung-buc-tam-thu-3-tap/",
-    "videoUrl": "./media-sach/sach_17_nhung_buc_tam_thu/renders/sach_17_nhung_buc_tam_thu_v01.mp4",
+    "videoUrl": "./assets/videos/sach_17.mp4",
     "duration": "0:38",
     "summary": "Ngày đọc & tóm tắt: 2026-12-08",
     "highlights": [
@@ -319,7 +319,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Nhung-chang-duong-tu-hoc-bia1-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/nhung-chang-duong-tu-hoc-cua-nguoi-cu-si/",
-    "videoUrl": "./media-sach/sach_18_nhung_chang_duong_tu_hoc_cua_nguoi_cu_si/renders/sach_18_nhung_chang_duong_tu_hoc_cua_nguoi_cu_si_v01.mp4",
+    "videoUrl": "./assets/videos/sach_18.mp4",
     "duration": "0:48",
     "summary": "1. Chặng 1: Sống tròn bổn phận gia đình và giữ trọn Ngũ Giới (đạo đức nhân bản).",
     "highlights": [
@@ -336,7 +336,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Phật Gốc & Chánh Kiến",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-NLGPD-Bia-01-215x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/nhung-loi-goc-phat-day-4-tap/",
-    "videoUrl": "./media-sach/sach_19_nhung_loi_goc_phat_day/renders/sach_19_nhung_loi_goc_phat_day_v01.mp4",
+    "videoUrl": "./assets/videos/sach_19.mp4",
     "duration": "0:26",
     "summary": "Nội dung cốt lõi: Bộ sách 4 tập trích giảng trực tiếp các bài kinh nguyên thủy (Nikāya) do Hòa thượng Thích Minh Châu dịch, làm sáng tỏ lời dạy gốc của Đức Phật về Giới – Định – Tuệ, ly dục, ly ác pháp và làm chủ sinh tử.",
     "highlights": [
@@ -352,7 +352,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Nhung-loi-tam-huyet-bia1-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/nhung-loi-tam-huyet/",
-    "videoUrl": "./media-sach/sach_20_nhung_loi_tam_huyet/renders/sach_20_nhung_loi_tam_huyet_v01.mp4",
+    "videoUrl": "./assets/videos/sach_20.mp4",
     "duration": "0:22",
     "summary": "Nội dung cốt lõi: Ghi lại những lời dặn dò sâu nặng nhất của Trưởng Lão về việc giữ gìn đạo đức nhân bản, tu tập chân thật không chạy theo danh lợi, và nỗ lực tự cứu mình thoát khỏi bể khổ luân hồi.",
     "highlights": [
@@ -368,7 +368,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Thiền Định & Pháp Tu",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2016/02/Phap-tu-cua-Phat-Tu-vo-luong-tam-29-11-2013-768x1050.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/phap-tu-cua-phat-lam-chu-sinh-gia-benh-chet-2/",
-    "videoUrl": "./media-sach/sach_21_phap_tu_lam_chu_sinh_gia_benh_chet/renders/sach_21_phap_tu_lam_chu_sinh_gia_benh_chet_v01.mp4",
+    "videoUrl": "./assets/videos/sach_21.mp4",
     "duration": "0:27",
     "summary": "Nội dung cốt lõi: Trình bày phương pháp thực hành cụ thể (Định Niệm Hơi Thở, Định Vô Lậu, Tứ Niệm Xứ, Tứ Thánh Định) giúp hành giả đẩy lùi bệnh tật, làm chủ tuổi già và an nhiên tự tại trước cái chết.",
     "highlights": [
@@ -384,7 +384,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Phật Gốc & Chánh Kiến",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2016/02/Phat-giao-co-duong-loi-rieng-20-10-2015-225x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/phat-giao-co-duong-loi-rieng-2/",
-    "videoUrl": "./media-sach/sach_22_phat_giao_co_duong_loi_rieng/renders/sach_22_phat_giao_co_duong_loi_rieng_v01.mp4",
+    "videoUrl": "./assets/videos/sach_22.mp4",
     "duration": "0:26",
     "summary": "Nội dung cốt lõi: Phân định rạch ròi con đường độc đáo của Phật giáo Nguyên thủy (tự lực, nhân quả, giới – định – tuệ, vô ngã) với các tôn giáo thần quyền và các truyền thống ngoại đạo khác.",
     "highlights": [
@@ -400,7 +400,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Thiền Định & Pháp Tu",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Song-mot-minh-nhu-Te-Nguu-Bia-2010-TTedit-2014-205x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/song-mot-minh-nhu-con-te-nguu/",
-    "videoUrl": "./media-sach/sach_23_song_mot_minh_nhu_con_te_nguu/renders/sach_23_song_mot_minh_nhu_con_te_nguu_v01.mp4",
+    "videoUrl": "./assets/videos/sach_23.mp4",
     "duration": "0:27",
     "summary": "Nội dung cốt lõi: Giảng giải Kinh Tê Ngưu (Kinh Tập) về hạnh Sống Độc Cư — bí quyết hàng đầu để thành tựu Thiền Định, tránh xa ồn ào thị phi, giữ tâm thanh tịnh và tự do như con tê ngưu một sừng.",
     "highlights": [
@@ -416,7 +416,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Song-10-dieu-lanh-bia1-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/song-muoi-dieu-lanh/",
-    "videoUrl": "./media-sach/sach_24_song_muoi_dieu_lanh/renders/sach_24_song_muoi_dieu_lanh_v01.mp4",
+    "videoUrl": "./assets/videos/sach_24.mp4",
     "duration": "0:30",
     "summary": "Nội dung cốt lõi: Hướng dẫn thực hành Thập Thiện Nghiệp (3 nghiệp Thân: không sát sinh, không trộm cướp, không tà dâm; 4 nghiệp Khẩu: không nói dối, không nói hai lưỡi, không nói ác, không nói thêu dệt; 3 nghiệp Ý: không tham, không sân, không si) để kiến…",
     "highlights": [
@@ -432,7 +432,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/Tao-duyen-GHCS-19-9-2011-225x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/tao-duyen-giao-hoa-chung-sinh/",
-    "videoUrl": "./media-sach/sach_25_tao_duyen_giao_hoa_chung_sanh/renders/sach_25_tao_duyen_giao_hoa_chung_sanh_v01.mp4",
+    "videoUrl": "./assets/videos/sach_25.mp4",
     "duration": "0:27",
     "summary": "Nội dung cốt lõi: Hướng dẫn cách gieo duyên chánh pháp đúng mực, lấy thân giáo (tấm gương đạo đức sống động) làm gốc, không cưỡng ép hay tranh luận hơn thua, tùy duyên giúp người nhận ra lợi ích của đạo đức nhân quả.",
     "highlights": [
@@ -448,7 +448,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Thiền Định & Pháp Tu",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-Thien-can-ban-12-8-2014-219x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/thien-can-ban/",
-    "videoUrl": "./media-sach/sach_26_thien_can_ban/renders/sach_26_thien_can_ban_v01.mp4",
+    "videoUrl": "./assets/videos/sach_26.mp4",
     "duration": "0:28",
     "summary": "Nội dung cốt lõi: Hướng dẫn nhập môn Thiền Định Phật giáo Nguyên thủy đúng kỹ thuật: chuẩn bị giới luật thanh tịnh, ngồi kiết già/bán già thẳng lưng, thực hành Định Niệm Hơi Thở kết hợp Đi Kinh Hành và Như Lý Tác Ý, tránh rơi vào thiền ức chế hay tưởng định.",
     "highlights": [
@@ -464,7 +464,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/Tho-Tam-quy-Ngu-gioi-08-4-2012-768x1126.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/tho-tam-quy-ngu-gioi/",
-    "videoUrl": "./media-sach/sach_27_tho_tam_quy_ngu_gioi/renders/sach_27_tho_tam_quy_ngu_gioi_v01.mp4",
+    "videoUrl": "./assets/videos/sach_27.mp4",
     "duration": "0:28",
     "summary": "Nội dung cốt lõi: Giải thích sâu sắc ý nghĩa chân thật của Tam Quy (nương tựa Phật – Pháp – Tăng như tấm gương đạo đức và con đường giải thoát) và Ngũ Giới (5 nguyên tắc đạo đức nhân bản: không sát sinh, không trộm cướp, không tà dâm, không nói dối, không…",
     "highlights": [
@@ -480,7 +480,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Phật Gốc & Chánh Kiến",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/web-VHPGTT-Bia-01-208x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/van-hoa-phat-giao-truyen-thong-2-tap/",
-    "videoUrl": "./media-sach/sach_28_van_hoa_phat_giao_truyen_thong/renders/sach_28_van_hoa_phat_giao_truyen_thong_v01.mp4",
+    "videoUrl": "./assets/videos/sach_28.mp4",
     "duration": "0:26",
     "summary": "Nội dung cốt lõi: Bộ sách 2 tập (hơn 155.000 từ) phân tích nền Văn hóa Đạo đức Nhân bản của Phật giáo truyền thống, cách ứng xử văn minh trong lễ cưới, lễ tang, ngày giỗ, Tết cổ truyền theo tinh thần không sát sinh, không mê tín, tiết kiệm và tràn đầy lòng…",
     "highlights": [
@@ -496,7 +496,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Hướng Dẫn Tu Học & Lịch Sử",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2018/09/sach-truong-lao-thich-thong-lac-cuoc-doi-va-dao-nghiep-1-215x300.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/truong-lao-thich-thong-lac-cuoc-doi-va-dao-nghiep/",
-    "videoUrl": "./media-sach/sach_29_cuoc_doi_va_dao_nghiep/renders/sach_29_cuoc_doi_va_dao_nghiep_v01.mp4",
+    "videoUrl": "./assets/videos/sach_29.mp4",
     "duration": "0:29",
     "summary": "Nội dung cốt lõi: Tái hiện trọn vẹn cuộc đời thanh bần, nghị lực phi thường của Trưởng Lão Thích Thông Lạc (1928–2013) từ thuở xuất gia, 10 năm nhập thất chứng đạo, đến sự nghiệp dựng lại Tu Viện Chơn Như và để lại gia tài hàng chục bộ sách chấn hưng Phật…",
     "highlights": [
@@ -512,7 +512,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2015/11/Thanh-qui-TVCN-Bia-2010-768x1124.jpg",
     "sourceUrl": "https://tuvienchonnhu.net/thanh-qui-tu-vien-chon-nhu-2010/",
-    "videoUrl": "./media-sach/sach_30_thanh_quy_tu_vien_chon_nhu/renders/sach_30_thanh_quy_tu_vien_chon_nhu_v01.mp4",
+    "videoUrl": "./assets/videos/sach_30.mp4",
     "duration": "0:24",
     "summary": "Nội dung cốt lõi: Hệ thống nội quy, thời khóa sinh hoạt và kỷ luật tu tập nghiêm túc tại Tu Viện Chơn Như (ăn ngày một bữa, giữ im lặng tuyệt đối, sống độc cư trong thất, không giao tiếp vô ích) nhằm tạo môi trường lý tưởng nhất cho người xuất gia và cư sĩ…",
     "highlights": [
@@ -528,7 +528,7 @@ export const CHON_NHU_BOOKS = [
     "categoryName": "Đạo Đức & Giới Hạnh",
     "cover": "https://tuvienchonnhu.net/wp-content/uploads/2018/02/mau-truyen-long-yeu-thuong-tap1-768x469.jpeg",
     "sourceUrl": "https://tuvienchonnhu.net/sach-tranh-long-yeu-thuong-tap-1/",
-    "videoUrl": "./media-sach/sach_31_sach_tranh_long_yeu_thuong/renders/sach_31_sach_tranh_long_yeu_thuong_v01.mp4",
+    "videoUrl": "./assets/videos/sach_31.mp4",
     "duration": "0:27",
     "summary": "Nội dung cốt lõi: Bộ 3 tập sách tranh minh họa sinh động, gần gũi cho thiếu nhi và gia đình về lòng hiếu thảo, sự trung thực, đức hiếu sinh thương yêu loài vật và tinh thần giúp đỡ mọi người xung quanh.",
     "highlights": [
